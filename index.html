@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Startrax Disco's | Your Night. Our Sound.</title>
+
+    <style>
+        :root {
+            --bg: #08060d;
+            --panel: #130d1c;
+            --purple: #a855f7;
+            --pink: #ec4899;
+            --blue: #4f8cff;
+            --text: #ffffff;
+            --muted: #b8adc5;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            background: #08060d;
+            padding: 15px;
+            border-bottom: 1px solid var(--purple);
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: var(--purple);
+        }
+
+        section {
+            padding: 80px 8%;
+        }
+
+        h1, h2 {
+            color: white;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 60px;
+        }
+
+        .hero span {
+            color: var(--purple);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 25px;
+            background: linear-gradient(
+                100deg,
+                #8b35d6,
+                #c026d3
+            );
+            border-radius: 30px;
+            color: white;
+            text-decoration: none;
+        }
+
+        .card {
+            background: var(--panel);
+            border: 1px solid var(--purple);
+            border-radius: 20px;
+            padding: 25px;
+            margin: 15px;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            background: #0d0913;
+            color: white;
+            border: 1px solid var(--purple);
+            border-radius: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            border-top: 1px solid var(--purple);
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#events">Upcoming Events</a>
+        <a href="#booking">Book an Event</a>
+        <a href="#team">Meet the Team</a>
+    </nav>
+</header>
+
+<!-- HOMEPAGE -->
+
+<section class="hero" id="home">
+
+    <img src="https://cdn.discordapp.com/attachments/1436355470083227759/1581668457785597962/e168209f-71ce-4f0c-83ea-01864f825e5e.png?ex=6b1ff30a&is=6b1ea18a&hm=ee381453102e9918ea4145d1b471a94c14856d22afb0b6652d04257c5f4793df&"
+         alt="Startrax Disco's Logo"
+         width="300">
+
+    <h1>
+        LET'S MAKE
+        <span>IT A NIGHT</span>
+        TO REMEMBER.
+    </h1>
+
+    <p>
+        The disco DJ you need for any occasion!
+        Music, entertainment and unforgettable events.
+    </p>
+
+    <a href="#booking" class="btn">
+        Book Your Event
+    </a>
+
+    <a href="#events" class="btn">
+        Upcoming Events
+    </a>
+
+</section>
+
+<!-- UPCOMING EVENTS -->
+
+<style>
+/* UPCOMING EVENTS */
+
+#events .section-subtitle {
+    color: #b8a8c9;
+    margin-bottom: 30px;
+}
+
+#events .events-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+#events .event-card {
+    background: #130d1c;
+    border: 1px solid rgba(168, 85, 247, 0.25);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+#events .event-card:hover {
+    transform: translateY(-7px);
+    border-color: #a855f7;
+    box-shadow: 0 10px 30px rgba(168, 85, 247, 0.2);
+}
+
+#events .event-image {
+    height: 200px;
+    position: relative;
+    overflow: hidden;
+    background: #20142d;
+}
+
+#events .event-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+#events .event-status {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: #a855f7;
+    color: white;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+#events .event-content {
+    padding: 22px;
+}
+
+#events .event-content h3 {
+    color: #c084fc;
+    margin-bottom: 15px;
+}
+
+#events .event-details {
+    color: #d6c9e3;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+#events .event-details p {
+    margin: 8px 0;
+}
+
+#events .event-content > p {
+    color: #b8a8c9;
+    line-height: 1.6;
+}
+
+#events .event-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 11px 20px;
+    background: linear-gradient(135deg, #9333ea, #c026d3);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#events .event-button:hover {
+    opacity: 0.85;
+    transform: scale(1.03);
+}
+
+@media (max-width: 600px) {
+    #events .events-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #events .event-image {
+        height: 180px;
+    }
+}
+</style>
+
+<section id="events">
+
+    <h2>Upcoming Events</h2>
+
+    <p class="section-subtitle">
+        Find out where Startrax Disco's are bringing the party next!
+    </p>
+
+    <div class="events-grid">
+
+        <!-- EVENT 1 -->
+        <div class="event-card">
+
+            <div class="event-image">
+                <img src="images/event1.jpg" alt="Christmas Disco">
+                <span class="event-status">Upcoming</span>
+            </div>
+
+            <div class="event-content">
+
+                <h3>Christmas Disco</h3>
+
+                <div class="event-details">
+                    <p>📅 Date: 21st Decemeber</p>
+                    <p>🕒 Time: 15:00 - 17:00</p>
+                    <p>📍 Venue: Manor Farm , Haydon Wick</p>
+                </div>
+
+                <p>
+                    Join Startrax Disco's for an evening
+                    of music, dancing and entertainment!
+                </p>
+            </div>
+        </div>
+
+        <!-- EVENT 2 -->
+        <div class="event-card">
+
+            <div class="event-image">
+                <img src="images/event2.jpg" alt="New Year's Party">
+                <span class="event-status">Coming Soon</span>
+            </div>
+
+            <div class="event-content">
+
+                <h3>New Year's Party</h3>
+
+                <div class="event-details">
+                    <p>📅 Date: 31st December</p>
+                    <p>🕒 Time: 19:00 - 24:00</p>
+                    <p>📍 Venue: The Savoy</p>
+                </div>
+
+                <p>
+                    Celebrate in style with great music,
+                    party lights and an unforgettable atmosphere!
+                </p>
+
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- BOOKING -->
+
+<!-- ============================= -->
+<!-- STARTRAX DISCO'S BOOKING FORM -->
+<!-- ============================= -->
+
+<section id="booking">
+
+    <h2>Book Startrax Disco's</h2>
+
+    <p class="booking-intro">
+        Planning an event? Let Startrax Disco's make it unforgettable!
+        Send us your booking enquiry below.
+    </p>
+
+    <div class="booking-card">
+
+        <form id="bookingForm">
+
+            <input
+                type="text"
+                name="name"
+                placeholder="Your Name"
+                autocomplete="name"
+                required
+            >
+
+            <input
+                type="email"
+                name="email"
+                placeholder="Email Address"
+                autocomplete="email"
+                required
+            >
+
+            <input
+                type="tel"
+                name="phone"
+                placeholder="Phone Number"
+                autocomplete="tel"
+                required
+            >
+
+            <select name="eventType" required>
+                <option value="">Choose Event Type</option>
+                <option value="Birthday Party">Birthday Party</option>
+                <option value="School Disco">School Disco</option>
+                <option value="Wedding">Wedding</option>
+                <option value="Pub Event">Pub Event</option>
+                <option value="Private Party">Private Party</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label for="eventDate">Event Date</label>
+
+            <input
+                type="date"
+                id="eventDate"
+                name="date"
+                required
+            >
+
+            <input
+                type="text"
+                name="venue"
+                placeholder="Venue / Location"
+                required
+            >
+
+            <textarea
+                name="message"
+                placeholder="Tell us about your event, timings, music requests and number of guests..."
+                rows="5"
+                required
+            ></textarea>
+
+            <button
+                class="booking-btn"
+                type="submit"
+                id="bookingSubmit"
+            >
+                Submit Booking
+            </button>
+
+            <p id="bookingStatus" role="status" aria-live="polite"></p>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- ============================= -->
+<!-- BOOKING FORM CSS -->
+<!-- ============================= -->
+
+<style>
+
+#booking {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+#booking h2 {
+    font-size: 32px;
+    color: #c084fc;
+    margin-bottom: 15px;
+}
+
+.booking-intro {
+    color: #ccc;
+    max-width: 600px;
+    margin: 0 auto 30px;
+    line-height: 1.6;
+}
+
+.booking-card {
+    max-width: 650px;
+    margin: auto;
+    padding: 35px;
+    background: #130d1c;
+    border: 1px solid #39244f;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(168, 85, 247, 0.12);
+    box-sizing: border-box;
+}
+
+#bookingForm {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+#bookingForm input,
+#bookingForm select,
+#bookingForm textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #39244f;
+    border-radius: 8px;
+    background: #08060d;
+    color: white;
+    font-family: inherit;
+    font-size: 15px;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+#bookingForm input:focus,
+#bookingForm select:focus,
+#bookingForm textarea:focus {
+    outline: none;
+    border-color: #a855f7;
+    box-shadow: 0 0 10px rgba(168, 85, 247, 0.3);
+}
+
+#bookingForm input::placeholder,
+#bookingForm textarea::placeholder {
+    color: #999;
+}
+
+#bookingForm select {
+    cursor: pointer;
+}
+
+#bookingForm label {
+    color: #c084fc;
+    font-weight: bold;
+    text-align: left;
+    margin-bottom: -10px;
+}
+
+#bookingForm input[type="date"] {
+    color-scheme: dark;
+}
+
+#bookingForm textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.booking-btn {
+    padding: 15px;
+    background: linear-gradient(135deg, #9333ea, #c026d3);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.booking-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(168, 85, 247, 0.4);
+}
+
+.booking-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+#bookingStatus {
+    font-weight: bold;
+    line-height: 1.5;
+    margin: 5px 0 0;
+}
+
+@media (max-width: 600px) {
+
+    #booking {
+        padding: 45px 15px;
+    }
+
+    .booking-card {
+        padding: 20px;
+    }
+
+    #booking h2 {
+        font-size: 26px;
+    }
+
+}
+
+</style>
+
+
+<!-- EMAILJS BOOKING SYSTEM -->
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script>
+
+(function () {
+
+    emailjs.init({
+        publicKey: "chmtIdGJHQEV1aK0S"
+    });
+
+})();
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const form = document.getElementById("bookingForm");
+    const button = document.getElementById("bookingSubmit");
+    const status = document.getElementById("bookingStatus");
+
+    // EMAILJS SETTINGS
+    const serviceID = "service_37j002b";
+
+    // TEMPLATE IDS
+    const bookingTemplateID = "template_bt7hfs4";
+    const customerTemplateID = "template_so8mvdd";
+
+    if (!form || !button || !status) {
+        console.error("Booking form elements could not be found.");
+        return;
+    }
+
+    form.addEventListener("submit", async function (event) {
+
+        event.preventDefault();
+
+        if (!form.checkValidity()) {
+            form.reportValidity();
+            return;
+        }
+
+        button.disabled = true;
+        button.textContent = "Sending...";
+        status.textContent = "";
+
+        // COLLECT BOOKING INFORMATION
+        const data = {
+            name: form.elements["name"].value.trim(),
+            email: form.elements["email"].value.trim(),
+            phone: form.elements["phone"].value.trim(),
+            eventType: form.elements["eventType"].value,
+            date: form.elements["date"].value,
+            venue: form.elements["venue"].value.trim(),
+            message: form.elements["message"].value.trim()
+        };
+
+        try {
+
+            status.textContent = "Sending your booking enquiry...";
+
+            // SEND BOTH EMAILS INDEPENDENTLY
+
+            const results = await Promise.allSettled([
+
+                // EMAIL 1: STARTRAX BOOKING ENQUIRY
+                emailjs.send(
+                    serviceID,
+                    bookingTemplateID,
+                    {
+                        ...data,
+                        to_email: "startraxdiscosdj@outlook.com"
+                    }
+                ),
+
+                // EMAIL 2: CUSTOMER CONFIRMATION
+                emailjs.send(
+                   serviceID,
+                   customerTemplateID,
+                   {
+                        ...data,
+                        email: data.email,
+                        to_email: data.email,
+                        email_type: "Booking Confirmation"
+                         }
+                          )
+
+            ]);
+
+            // CHECK RESULTS
+            const bookingSent = results[0].status === "fulfilled";
+            const customerSent = results[1].status === "fulfilled";
+
+            console.log("STARTRAX EMAIL:", results[0]);
+            console.log("CUSTOMER EMAIL:", results[1]);
+
+            if (bookingSent && customerSent) {
+
+                status.style.color = "#4ade80";
+                status.textContent =
+                    "Thank you! Your booking enquiry has been sent successfully. A confirmation email has been sent to you.";
+
+                form.reset();
+
+            } else if (bookingSent && !customerSent) {
+
+                status.style.color = "#facc15";
+                status.textContent =
+                    "Your booking has reached Startrax, but your confirmation email could not be sent. Please check your email address.";
+
+                console.error("Customer email failed:", results[1].reason);
+
+                form.reset();
+
+            } else if (!bookingSent && customerSent) {
+
+                status.style.color = "#f87171";
+                status.textContent =
+                    "Your confirmation email was sent, but your booking enquiry failed. Please contact Startrax Disco's.";
+
+                console.error("Booking email failed:", results[0].reason);
+
+            } else {
+
+                status.style.color = "#f87171";
+                status.textContent =
+                    "Both emails failed to send. Please try again.";
+
+                console.error("Booking email error:", results[0].reason);
+                console.error("Customer email error:", results[1].reason);
+
+            }
+
+        } catch (error) {
+
+            console.error("EMAILJS ERROR:", error);
+
+            status.style.color = "#f87171";
+            status.textContent =
+                "Something went wrong. Please try again.";
+
+        } finally {
+
+            button.disabled = false;
+            button.textContent = "Submit Booking";
+
+        }
+
+    });
+
+});
+
+</script>
+
+<!-- MEET THE TEAM -->
+
+<section id="team">
+
+    <h2>Meet the Team</h2>
+
+    <div class="card">
+        <h3>Nutz</h3>
+        <p>Manager</p>
+    </div>
+
+    <div class="card">
+        <h3>DJ Choas</h3>
+        <p>DJ</p>
+    </div>
+
+    <div class="card">
+        <h3>Havock</h3>
+        <p>Tech Support/ DJ</p>
+    </div>
+
+    <div class="card">
+        <h3>Leon</h3>
+        <p>DJ</p>
+    </div>
+
+</section>
+
+<footer>
+    <p>
+        © 2026 Startrax Disco's.
+        All rights reserved.
+    </p>
+</footer>
+
+</body>
+</html>
