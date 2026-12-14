@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Startrax Disco's Karaoke - Meet The Team</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            height: 100%;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #822372;
+            color: white;
+
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* NAVIGATION */
+        .topnav {
+            background-color: #1a1a1a;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+        }
+
+        .nav-logo img {
+            height: 60px;
+            width: auto;
+            display: block;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #d48cff;
+        }
+
+        /* MAIN CONTENT */
+        .content {
+            flex: 1;
+        }
+
+        /* PAGE TITLE */
+        .page-title {
+            padding: 30px;
+            font-size: 2.5rem;
+        }
+
+        /* TEAM CARDS */
+        .row {
+            width: 100%;
+            padding: 0 20px;
+        }
+
+        .row::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+        .column {
+            float: left;
+            width: 33.33%;
+            padding: 0 8px;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            background-color: rgba(40, 42, 40, 0.6);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            height: 100%;
+        }
+
+        .container {
+            padding: 16px;
+        }
+
+        .title {
+            color: #c7c7c7;
+            margin-bottom: 10px;
+        }
+
+        .container p {
+            line-height: 1.5;
+        }
+
+        /* FOOTER */
+        .footer {
+            background-color: #1a1a1a;
+            text-align: center;
+            padding: 25px;
+            margin-top: auto;
+        }
+
+        /* MOBILE */
+        @media screen and (max-width: 768px) {
+
+            .topnav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .column {
+                width: 100%;
+            }
+
+            .page-title {
+                font-size: 2rem;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="topnav">
+
+        <div class="nav-logo">
+            <a href="index.html">
+                <img src="https://media.discordapp.net/attachments/1436355470083227759/1581668457785597962/e168209f-71ce-4f0c-83ea-01864f825e5e.png?ex=6b1ff30a&is=6b1ea18a&hm=ee381453102e9918ea4145d1b471a94c14856d22afb0b6652d04257c5f4793df&format=webp&quality=lossless&width=1024&height=1024"
+                    alt="Startrax Logo">
+            </a>
+        </div>
+
+        <div class="nav-links">
+            <a href="maintenance.html">Home</a>
+            <a href="meettheteam.html">Meet The Team</a>
+            <a href="upcomingevents.html">Upcoming Events</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+    </nav>
+
+    <main class="content">
+
+        <h2 class="page-title">Meet The Team</h2>
+
+        <div class="row">
+
+            <div class="column">
+                <div class="card">
+                    <div class="container">
+                        <h2>DJ Chaos</h2>
+                        <p class="title">Main DJ & Area Manager</p>
+                        <p>DJ Chaos is the main DJ at StarTrax Disco Karaoke.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="column">
+                <div class="card">
+                    <div class="container">
+                        <h2>DJ Havoke</h2>
+                        <p class="title">Roady and Backup DJ</p>
+                        <p>
+                            DJ Havoke is the second face of StarTrax Disco.
+                            He is in control of setting up all equipment and
+                            sometimes steps in for the main DJ.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="column">
+                <div class="card">
+                    <div class="container">
+                        <h2>DJ Nutz</h2>
+                        <p class="title">Manager & Founder</p>
+                        <p>
+                            Nutz is the founder and main manager of StarTrax Disco
+                            and the creator of the company. He deals with all
+                            enquiries and calls alongside DJ Chaos and occasionally
+                            can be found at the DJ booth.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="column">
+                <div class="card">
+                    <div class="container">
+                        <h2>DJ Leon</h2>
+                        <p class="title">Guest DJ</p>
+                        <p>
+                            Guest DJ here at StarTrax who will occasionally
+                            be at events hosted by StarTrax Disco.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <p>
+            &copy; <span id="year"></span> Startrax Disco's Karaoke.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+    <script>
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+
+</html>

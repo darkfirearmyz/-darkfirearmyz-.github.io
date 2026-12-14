@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Startrax Disco's Karaoke</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap"
+          rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #822372;
+            color: white;
+        }
+
+        /* NAVIGATION */
+
+        .topnav {
+            background-color: #1a1a1a;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+        }
+
+        .nav-logo img {
+            height: 40px;
+            width: auto;
+            display: block;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #d48cff;
+        }
+
+        /* HERO SECTION */
+
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero-logo {
+            width: 320px;
+            max-width: 90%;
+            height: auto;
+            margin-bottom: 40px;
+        }
+
+        .hero-title {
+            font-size: 3rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        .hero-subtitle {
+            font-size: 5rem;
+            font-weight: 900;
+            color: #ffffff;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+        }
+
+        .hero-text {
+            font-size: 1.25rem;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto 40px auto;
+        }
+
+        /* BUTTONS */
+
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            background-color: #FFD700;
+            color: #1a1a1a;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: white;
+            transform: translateY(-3px);
+        }
+
+        /* FOOTER */
+
+        .footer {
+            background-color: #1a1a1a;
+            text-align: center;
+            padding: 20px;
+            margin-top: 80px;
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 768px) {
+
+            .topnav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .nav-links {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero-title {
+                font-size: 2rem;
+            }
+
+            .hero-subtitle {
+                font-size: 3rem;
+            }
+
+            .hero-text {
+                font-size: 1rem;
+            }
+
+            .hero-logo {
+                width: 220px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <nav class="topnav">
+
+        <div class="nav-logo">
+            <a href="index.html">
+                <img src="https://media.discordapp.net/attachments/1436355470083227759/1581668457785597962/e168209f-71ce-4f0c-83ea-01864f825e5e.png?ex=6b1ff30a&is=6b1ea18a&hm=ee381453102e9918ea4145d1b471a94c14856d22afb0b6652d04257c5f4793df&format=webp&quality=lossless&width=1024&height=1024"
+                     alt="Startrax Logo">
+            </a>
+        </div>
+
+        <div class="nav-links">
+            <a href="maintenance.html">Home</a>
+            <a href="meettheteam.html">Meet The Team</a>
+            <a href="upcomingevents.html">Upcoming Events</a>
+            <a href="bookanevent.html">Book An Event</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+    </nav>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <img src="https://media.discordapp.net/attachments/1436355470083227759/1581668457785597962/e168209f-71ce-4f0c-83ea-01864f825e5e.png?ex=6b1ff30a&is=6b1ea18a&hm=ee381453102e9918ea4145d1b471a94c14856d22afb0b6652d04257c5f4793df&format=webp&quality=lossless&width=1024&height=1024"
+             alt="Startrax Logo"
+             class="hero-logo">
+
+        <h1 class="hero-title">LET'S MAKE THIS</h1>
+
+        <h2 class="hero-subtitle">A NIGHT TO REMEMBER</h2>
+
+        <p class="hero-text">
+            The disco DJ you need for any occasion! Music, entertainment,
+            and unforgettable events that keep your guests dancing all night long.
+        </p>
+
+        <div class="hero-buttons">
+            <button class="btn">Book Now</button>
+            <button class="btn">Contact Us</button>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+        <p>
+            &copy; <span id="year"></span> Startrax Disco's Karaoke.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+
+</html>
